@@ -1,0 +1,12 @@
+{
+  "name": "blue-j-plugins",
+  "description": "Blue J plugins for Claude.",
+  "owner": { "name": "Blue J" },
+  "plugins": [
+    {
+      "name": "blue-j",
+      "source": "./plugins/blue-j",
+      "description": "Research tax questions with Blue J: US, Canadian, UK and international tax, answered with inline citations to Blue J sources. Requires a Blue J account."
+    }
+  ]
+}
