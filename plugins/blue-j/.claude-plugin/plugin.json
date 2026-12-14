@@ -8,6 +8,7 @@
   "repository": "https://github.com/bluejlegal/blue-j-plugins",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://www.bluej.com/privacy-notice",
+  "termsOfServiceUrl": "https://www.bluej.com/terms-of-use",
   "keywords": [
     "tax",
     "tax-research",

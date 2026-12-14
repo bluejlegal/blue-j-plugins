@@ -25,6 +25,9 @@ Research tax questions with Blue J from your AI assistant. Ask about US, Canadia
 
 Your questions go to Blue J, along with any facts and document excerpts the assistant includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice).
 
+## Terms of Service
+https://www.bluej.com/terms-of-use
+
 ## Troubleshooting
 
 - **You signed in, but the assistant still can't reach Blue J.** Your organization may not have access from this assistant turned on yet. Contact Blue J support.
