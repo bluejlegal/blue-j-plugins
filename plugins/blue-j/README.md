@@ -1,16 +1,16 @@
 # Blue J
 
-Research tax questions with Blue J from your AI assistant. Ask about US, Canadian, UK or international tax, including OECD/Pillar 2, or about FASB accounting standards. Answers come from Blue J's research, with inline citations to the sources it relied on.
+Use Blue J's tax intelligence to power your tax work: research, review returns, respond to notices, analyze agreements, draft client communications, and more. Requires a Blue J account.
 
 ## What you need
 
-- **A Blue J account.** Which jurisdictions you can research (US, Canada, UK) depends on your Blue J subscription.
-- **Access from your assistant, turned on for your organization.** If you're not sure whether it is, contact Blue J support.
+- **A Blue J account.** A paid Blue J subscription. Your plan determines which jurisdictions and content you can access.
+- **Access from your agent, turned on for your organization in Blue J.** If you are not sure whether access is enabled, contact Blue J support. 
+
 
 ## What's included
 
-- **The Blue J connector** (an MCP server). It gives the assistant Blue J's research tools: `blue-j-ask-us`, `blue-j-ask-ca` and `blue-j-ask-uk`, depending on your subscription. It also lets the assistant open the Blue J sources it cites.
-- **The `blue-j-tax-research` skill.** which helps the connector send your questions to Blue J and formats the answers it receives.
+- **The Blue J connector** (an MCP server). The connector gives the agent access to Blue J’s tools -  `blue-j-ask-us`, `blue-j-ask-ca` and `blue-j-ask-uk` - depending on your subscription. It also lets the agent open the Blue J sources it cites.
 
 ## Install
 
@@ -23,15 +23,15 @@ Research tax questions with Blue J from your AI assistant. Ask about US, Canadia
 
 ## Your data
 
-Your questions go to Blue J, along with any facts and document excerpts the assistant includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice).
+Your questions go to Blue J, along with any facts and document excerpts the agent includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice) and Blue J’s [data processing agreement](https://www.bluej.com/data-processing-agreement).
 
 ## Terms of Service
 https://www.bluej.com/terms-of-use
 
 ## Troubleshooting
 
-- **You signed in, but the assistant still can't reach Blue J.** Your organization may not have access from this assistant turned on yet. Contact Blue J support.
-- **A jurisdiction's research tool is missing.** Your subscription may not include it. The assistant uses another Blue J tool where its sources cover the question, and says when coverage is limited.
+- **You signed in, but the agent still can't reach Blue J.** Your organization may not have access from this agent enabled in Blue J. Contact Blue J support.
+- **A jurisdiction's research tool is missing.** Your subscription may not include it. The agent uses another Blue J tool where its sources cover the question, and says when coverage is limited.
 
 ## Support
 

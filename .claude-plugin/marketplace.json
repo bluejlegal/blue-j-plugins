@@ -6,7 +6,7 @@
     {
       "name": "blue-j",
       "source": "./plugins/blue-j",
-      "description": "Research tax questions with Blue J: US, Canadian, UK and international tax, answered with inline citations to Blue J sources. Requires a Blue J account."
+      "description": "Bring Blue J’s tax intelligence into Claude to power your tax work: research, review returns, respond to notices, analyze agreements, draft client communications, and more. Requires a Blue J account."
     }
   ]
 }
