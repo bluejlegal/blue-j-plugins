@@ -30,7 +30,7 @@ You can also add the connector by URL. In **Customize › Connectors**, choose *
 
 ## Your data
 
-Your questions go to Blue J, along with any facts and document excerpts the agent includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice) and [data processing agreement](https://www.bluej.com/data-processing-agreement).
+Your prompts go to Blue J, along with any facts and document excerpts the agent includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice) and Blue J's [data processing agreement](https://www.bluej.com/data-processing-agreement).
 
 ## Terms of service
 
@@ -39,7 +39,7 @@ Your use of Blue J is subject to Blue J's [terms of use](https://www.bluej.com/t
 ## Troubleshooting
 
 - **You signed in, but the agent still can't reach Blue J.** Your organization may not have access from this agent enabled in Blue J. Contact Blue J support.
-- **A jurisdiction's research tool is missing.** Your subscription may not include it. The agent uses another Blue J tool where its sources cover the question, and says when coverage is limited.
+- **A jurisdiction's research tool is missing.** Your subscription may not include it. The agent uses another Blue J tool where its sources cover the prompt, and says when coverage is limited.
 
 ## Support
 
