@@ -30,7 +30,7 @@ You can also add the connector by URL. In **Customize › Connectors**, choose *
 
 ## Your data
 
-Your prompts go to Blue J, along with any facts and document excerpts the agent includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice) and Blue J’s [data processing agreement](https://www.bluej.com/data-processing-agreement).
+Your prompts go to Blue J, along with any facts and document excerpts the agent includes in them. See Blue J's [privacy notice](https://www.bluej.com/privacy-notice) and Blue J’s [data processing agreement](https://www.bluej.com/uk/data-processing-agreement).
 
 ## Terms of Service
 Your use of Blue J is subject to Blue J's [terms of use](https://www.bluej.com/terms-of-use).
