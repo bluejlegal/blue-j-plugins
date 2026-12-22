@@ -1,0 +1,12 @@
+{
+  "name": "blue-j-plugins",
+  "description": "Blue J plugins for Claude.",
+  "owner": { "name": "Blue J" },
+  "plugins": [
+    {
+      "name": "blue-j",
+      "source": "./plugins/blue-j",
+      "description": "Bring Blue J’s tax intelligence into Claude to power your tax work: research, review returns, respond to notices, analyze agreements, draft client communications, and more. Requires a Blue J account."
+    }
+  ]
+}
