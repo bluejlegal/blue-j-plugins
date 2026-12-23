@@ -104,7 +104,7 @@ For historical questions, give Blue J the relevant date or period and ask for th
 
 The Blue J MCP server also supports MCP resource reads (`resources/read`). For any inline citation containing a Blue J Internal ID, you can use that exact ID to retrieve the content Blue J exposes for that resource. This capability is separate from the three question-answering tools.
 
-You don't need to read a resource to cite it. Each Blue J answer includes citations to its sources, with each source's title and URI, which is enough to format its citation. Read a resource only when you need its full text: to check the original wording and context, for deeper analysis, or to find a citation detail the source list doesn't give. Hosts may ask the user to approve every read, so don't read resources you won't use.
+You don't need to read a resource to cite it. Each Blue J answer includes citations to its sources, with each source's title and URI, which is enough to format its citation. Read a resource only when you need its full text. Don't read a resource to double-check a point Blue J has already answered and cited. Read one only when the user asks for the source text, when Blue J's answers conflict or leave a needed point unsupported, or when a citation detail is missing from the source list. Hosts may ask the user to approve every read, so don't read resources you won't use.
 
 Use the host's MCP resource-reading interface for the `blue-j` server. Use the resource URI returned with the citation, such as `bluej://{Blue J Internal ID}`. A resource-read request uses the resource identifier or URI required by that interface, not a self-contained research `question`.
 
