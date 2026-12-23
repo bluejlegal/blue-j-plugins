@@ -14,6 +14,7 @@ Blue J is for tax and accounting professionals. Answers are AI-generated researc
 ## What's included
 
 - **The Blue J connector** (an MCP server). The connector gives the agent access to Blue J's tools (`blue-j-ask-us`, `blue-j-ask-ca` and `blue-j-ask-uk`), depending on your subscription. It also lets the agent open the Blue J sources it cites.
+- **The [`blue-j-tax-research` skill](skills/blue-j-tax-research/SKILL.md)** (included with the plugin). The skill guides the agent in sending your tax questions to Blue J and in keeping Blue J's source citations in its answers.
 
 ## Install
 
